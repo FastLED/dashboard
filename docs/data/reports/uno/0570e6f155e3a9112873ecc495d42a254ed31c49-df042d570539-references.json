@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "report": "data/reports/uno/0570e6f155e3a9112873ecc495d42a254ed31c49-df042d570539.json",
+  "elf_digest": "fb51cda9bc8c84212aca7b56fac917195e45e7f26be9fa3c9a37ce6c0bfc8dc8",
+  "fbuild": "2.5.61+git.5e21cae1fb68",
+  "elf_verified": true,
+  "analyzed_at": "2027-01-01T09:39:58.074Z",
+  "entry_address": 0,
+  "disassembly": "analyzed",
+  "cross_reference_table": "absent",
+  "incoming_edges": 59,
+  "outgoing_edges": 59,
+  "object_references": 0,
+  "unexplained_symbols": [
+    "__vector_16 @ 0x9a8 (nm)",
+    "_GLOBAL__sub_I__ZN2fl6detail12gDitherFrameE @ 0xa3c (nm)",
+    "_ZN2fl9platforms22fastled_watchdog_init3Ev @ 0x76 (nm)",
+    "__do_global_ctors @ 0xb6 (nm)",
+    "__do_copy_data @ 0x90 (nm)",
+    "__vector_12 @ 0x786 (nm)",
+    "__do_clear_bss @ 0xa6 (nm)",
+    "_ZTV16APA102ControllerILh11ELh13ELN2fl6EOrderE10ELm2ELNS0_26FiveBitGammaCorrectionModeE0ELm0ELm4294967295EE @ 0x80010e (nm)",
+    "_ZTVN2fl14CLEDControllerE @ 0x800100 (nm)",
+    "__usmulhisi3_tail @ 0xc94 (nm)",
+    "_ZL16gControllersData @ 0x800154 (nm)",
+    "_ZZN2fl20AVRHardwareSPIOutputILh11ELh13ELm2EE10shouldWaitEbE5sWait @ 0x80011e (nm)"
+  ],
+  "unresolved_names": [
+    ".do_clear_bss_start @ 0xb0",
+    "L_411 @ 0x390",
+    "__DATA_REGION_ORIGIN__ @ 0x800060",
+    "__data_end @ 0x80011e",
+    "__udivmodhi4_ep @ 0xc7e",
+    "__udivmodsi4_ep @ 0xc2c",
+    "__vectors @ 0x0",
+    "_exit @ 0xcb4"
+  ],
+  "warnings": [
+    "Linker map has no Cross Reference Table."
+  ]
+}
